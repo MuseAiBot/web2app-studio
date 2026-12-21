@@ -4,7 +4,6 @@
 
 # Build-Web-and-Mobile-Apps
 
-![Build Web And Mobile Apps](assets/hero.svg)
 
 > web2app.studio - turn a live website URL into a launch-ready app shell for Android, iOS, Windows, macOS, Linux, and the web/PWA.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
