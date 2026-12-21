@@ -1,3 +1,5 @@
+> Renamed Dec 20, 2026 from `Build-Web-and-Mobile-Apps` to `web2app-studio`. Old name burned, never reuse. Repository preserved, never deleted.
+
 <div align="center">
 
 # Build-Web-and-Mobile-Apps
